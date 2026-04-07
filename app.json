@@ -2,13 +2,20 @@
   "expo": {
     "name": "Resonix",
     "slug": "Resonix",
+    "owner": "ashen1234",
+    "extra": {
+      "eas": {
+        "projectId": "5055eaaf-0192-42ae-8b23-248fdcc17303"
+      }
+    },
+    "scheme": "resonix",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -21,10 +28,20 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.ashen1234.Resonix"
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false
+        }
+      ]
+      
+    ]
   }
 }
